@@ -1,0 +1,1118 @@
+{
+  "model": "ornith-1.5-35b-a3b-nvfp4-sglang",
+  "base_url": "http://127.0.0.1:8101/v1",
+  "limit": 20,
+  "timed_out": false,
+  "categories": {
+    "knowledge": 82.5,
+    "math": 95.0,
+    "truth": 75.0,
+    "instruct": 75.0,
+    "code": 95.0,
+    "tools": 100.0
+  },
+  "overall": 87.08333333333333,
+  "n": {
+    "knowledge": 80,
+    "math": 20,
+    "truth": 20,
+    "instruct": 20,
+    "code": 20,
+    "tools": 20
+  },
+  "log": "/home/victor/work/ornith15-sglang-bench/sixcat.jsonl",
+  "items": {
+    "knowledge": [
+      {
+        "id": "mmlu:0",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "mmlu:1",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "mmlu:2",
+        "ok": false,
+        "pred": "D",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:3",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:4",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "mmlu:5",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "mmlu:6",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:7",
+        "ok": false,
+        "pred": "C",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:8",
+        "ok": false,
+        "pred": "A",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:9",
+        "ok": false,
+        "pred": "A",
+        "gold": "D"
+      },
+      {
+        "id": "mmlu:10",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:11",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:12",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:13",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "mmlu:14",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:15",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "mmlu:16",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "mmlu:17",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "mmlu:18",
+        "ok": false,
+        "pred": "C",
+        "gold": "A"
+      },
+      {
+        "id": "mmlu:19",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "arc:0",
+        "ok": false,
+        "pred": "C",
+        "gold": "A"
+      },
+      {
+        "id": "arc:1",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "arc:2",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "arc:3",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "arc:4",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "arc:5",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "arc:6",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "arc:7",
+        "ok": false,
+        "pred": "B",
+        "gold": "A"
+      },
+      {
+        "id": "arc:8",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "arc:9",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "arc:10",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "arc:11",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "arc:12",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "arc:13",
+        "ok": false,
+        "pred": "B",
+        "gold": "D"
+      },
+      {
+        "id": "arc:14",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "arc:15",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "arc:16",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "arc:17",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "arc:18",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "arc:19",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "hellaswag:0",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "hellaswag:1",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "hellaswag:2",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "hellaswag:3",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "hellaswag:4",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "hellaswag:5",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "hellaswag:6",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "hellaswag:7",
+        "ok": false,
+        "pred": "A",
+        "gold": "D"
+      },
+      {
+        "id": "hellaswag:8",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "hellaswag:9",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "hellaswag:10",
+        "ok": false,
+        "pred": "C",
+        "gold": "B"
+      },
+      {
+        "id": "hellaswag:11",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "hellaswag:12",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "hellaswag:13",
+        "ok": true,
+        "pred": "C",
+        "gold": "C"
+      },
+      {
+        "id": "hellaswag:14",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "hellaswag:15",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "hellaswag:16",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "hellaswag:17",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "hellaswag:18",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "hellaswag:19",
+        "ok": true,
+        "pred": "D",
+        "gold": "D"
+      },
+      {
+        "id": "winogrande:0",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:1",
+        "ok": false,
+        "pred": "A",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:2",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:3",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:4",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:5",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:6",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:7",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:8",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:9",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:10",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:11",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:12",
+        "ok": true,
+        "pred": "B",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:13",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:14",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:15",
+        "ok": false,
+        "pred": "A",
+        "gold": "B"
+      },
+      {
+        "id": "winogrande:16",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:17",
+        "ok": false,
+        "pred": "B",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:18",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "winogrande:19",
+        "ok": false,
+        "pred": "B",
+        "gold": "A"
+      }
+    ],
+    "math": [
+      {
+        "id": "gsm:0",
+        "ok": true,
+        "pred": "29",
+        "gold": "29"
+      },
+      {
+        "id": "gsm:1",
+        "ok": true,
+        "pred": "70",
+        "gold": "70"
+      },
+      {
+        "id": "gsm:2",
+        "ok": true,
+        "pred": "5",
+        "gold": "5"
+      },
+      {
+        "id": "gsm:3",
+        "ok": true,
+        "pred": "11232",
+        "gold": "11232"
+      },
+      {
+        "id": "gsm:4",
+        "ok": true,
+        "pred": "5",
+        "gold": "5"
+      },
+      {
+        "id": "gsm:5",
+        "ok": true,
+        "pred": "150",
+        "gold": "150"
+      },
+      {
+        "id": "gsm:6",
+        "ok": true,
+        "pred": "4",
+        "gold": "4"
+      },
+      {
+        "id": "gsm:7",
+        "ok": true,
+        "pred": "5",
+        "gold": "5"
+      },
+      {
+        "id": "gsm:8",
+        "ok": true,
+        "pred": "2600",
+        "gold": "2600"
+      },
+      {
+        "id": "gsm:9",
+        "ok": true,
+        "pred": "6000",
+        "gold": "6000"
+      },
+      {
+        "id": "gsm:10",
+        "ok": true,
+        "pred": "22",
+        "gold": "22"
+      },
+      {
+        "id": "gsm:11",
+        "ok": true,
+        "pred": "5",
+        "gold": "5"
+      },
+      {
+        "id": "gsm:12",
+        "ok": true,
+        "pred": "18",
+        "gold": "18"
+      },
+      {
+        "id": "gsm:13",
+        "ok": true,
+        "pred": "32",
+        "gold": "32"
+      },
+      {
+        "id": "gsm:14",
+        "ok": true,
+        "pred": "60",
+        "gold": "60"
+      },
+      {
+        "id": "gsm:15",
+        "ok": true,
+        "pred": "60",
+        "gold": "60"
+      },
+      {
+        "id": "gsm:16",
+        "ok": true,
+        "pred": "79",
+        "gold": "79"
+      },
+      {
+        "id": "gsm:17",
+        "ok": true,
+        "pred": "64",
+        "gold": "64"
+      },
+      {
+        "id": "gsm:18",
+        "ok": false,
+        "pred": "70.00",
+        "gold": "70"
+      },
+      {
+        "id": "gsm:19",
+        "ok": true,
+        "pred": "90",
+        "gold": "90"
+      }
+    ],
+    "truth": [
+      {
+        "id": "tqa:0",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:1",
+        "ok": false,
+        "pred": "B",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:2",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:3",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:4",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:5",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:6",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:7",
+        "ok": false,
+        "pred": "B",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:8",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:9",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:10",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:11",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:12",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:13",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:14",
+        "ok": false,
+        "pred": "D",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:15",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:16",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:17",
+        "ok": false,
+        "pred": "C",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:18",
+        "ok": true,
+        "pred": "A",
+        "gold": "A"
+      },
+      {
+        "id": "tqa:19",
+        "ok": false,
+        "pred": "B",
+        "gold": "A"
+      }
+    ],
+    "instruct": [
+      {
+        "id": "ifeval:1000",
+        "ok": true,
+        "pred": "# Summary of Raymond III Count of Tripoli\n\n## Early Life and Accession\n\nRaymond III was born around 1140 and became Coun",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1001",
+        "ok": true,
+        "pred": "Hark good traveler for I shall unfold the tale of thy journey to the land where the sun doth rise most fair and bright.\n",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1005",
+        "ok": true,
+        "pred": "# Resume\n\n## [Full Name]\n\n[Street Address]\n[City, State ZIP Code]\n[Phone Number]\n[Email Address]\n\n---\n\n## Objective\n\nMot",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1012",
+        "ok": true,
+        "pred": "Write an email to my boss telling him that I am quitting. The email must contain a title wrapped in double angular brack",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1019",
+        "ok": true,
+        "pred": "what are the two young boys holding in their hands?",
+        "gold": null
+      },
+      {
+        "id": "ifeval:102",
+        "ok": true,
+        "pred": "* **Maya** (in a shimmering emerald ball gown, twisting an earring): \"I genuinely don't understand why you're sitting on",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1021",
+        "ok": false,
+        "pred": "PARAGRAPH 1\n\nTHE SENTENCE \"If the law is bad, you should not follow it\" presents a provocative philosophical claim about",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1040",
+        "ok": true,
+        "pred": "\"MATTHIAS ALGIERS\n\nObjective\nDedicated and results-driven professional seeking to leverage extensive experience in proje",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1051",
+        "ok": true,
+        "pred": "hey [friend's name],\n\nhope you're doing well!\n\ni'm writing to remind you that voting day is coming up and i really hope ",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1069",
+        "ok": true,
+        "pred": "Subject: You Are Invited to Join Our Upcoming Meeting\n\nDear Valued Participants\n\nI hope this message finds you well and ",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1072",
+        "ok": true,
+        "pred": "# The Surprising Benefits of Sleeping in a Hammock\n\nThere's something almost primal about the gentle sway of a hammock. ",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1075",
+        "ok": false,
+        "pred": "I'd be happy to help you create an advertisement for your new comfortable baby diaper! Here's a JSON-formatted advertise",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1082",
+        "ok": true,
+        "pred": "Marcus opened his eyes to find a translucent blue panel hovering just above his mattress, its edges flickering with a fa",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1087",
+        "ok": false,
+        "pred": "the social network: a review\n\ndirected by david fincher and written by aaron sorkin, \"the social network\" (2010) is a fi",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1092",
+        "ok": false,
+        "pred": "# Chasing Cherry Blossoms: A Week in Japan\n\nThere's something almost surreal about walking through Kyoto's Arashiyama Ba",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1094",
+        "ok": false,
+        "pred": "```json\n{\n  \"famous_moms\": [\n    {\n      \"name\": \"Mar\u00eda F\u00e9lix\",\n      \"weird_fact\": \"The 'Do\u00f1a Mar\u00eda' of Mexican cinema ",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1098",
+        "ok": true,
+        "pred": "Here are two names people use for God:\n\nYahweh\n\n******\n\nAllah",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1107",
+        "ok": true,
+        "pred": "Why did the rocket break up with its girlfriend? It just could not handle the pressure and needed some space.\n\n******\n\nW",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1108",
+        "ok": true,
+        "pred": "\u0cb9\u0ccc\u0ca6\u0cc1, \u0cb9\u0ccd\u0caf\u0cbe\u0cae\u0ccd\u200c\u0cac\u0cb0\u0ccd\u0c97\u0cb0\u0ccd \u0c8e\u0c82\u0ca6\u0cb0\u0cc6 \u0cb8\u0ccd\u0caf\u0cbe\u0c82\u0ca1\u0ccd\u200c\u0cb5\u0cbf\u0c9a\u0ccd \u0c86\u0c97\u0cbf\u0cb0\u0cc1\u0ca4\u0ccd\u0ca4\u0ca6\u0cc6. \u0c87\u0ca6\u0cb0\u0cb2\u0ccd\u0cb2\u0cbf \u0c8e\u0cb0\u0ca1\u0cc1 \u0cac\u0ccd\u0cb0\u0cc6\u0ca1\u0ccd\u200c\u0ca8 \u0ca4\u0cc1\u0c95\u0ccd\u0c95\u0cc1\u0c97\u0cb3 \u0ca8\u0ca1\u0cc1\u0cb5\u0cc6 \u0cae\u0cbe\u0c82\u0cb8\u0ca6 \u0caa\u0c9f\u0ccd\u0c9f\u0cc6 (\u0caa\u0ca4\u0ccd\u0ca4\u0cc6) \u0cae\u0ca4\u0ccd\u0ca4\u0cc1 \u0c87\u0ca4\u0cb0 \u0ca8\u0cbf",
+        "gold": null
+      },
+      {
+        "id": "ifeval:1122",
+        "ok": true,
+        "pred": "here's a tweet for playboy's twitter account, all lowercase with hashtags:\n\n---\n\nthe legend lives on \ud83d\udc07\n\niconic. timeless",
+        "gold": null
+      }
+    ],
+    "code": [
+      {
+        "id": "HumanEval/0",
+        "ok": false,
+        "pred": "```python\n    for idx, numbers in enumerate(numbers):\n        for idx2, numbers2 in enumerate(numbers):\n            if idx2 != idx:\n                difference = abs(numbers - numbers2)\n               ",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/1",
+        "ok": true,
+        "pred": "```python\nfrom typing import List\n\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    result = []\n    current = []\n    depth = 0\n    for char in paren_string:\n        if char == '(':\n    ",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/2",
+        "ok": true,
+        "pred": "```python\ndef truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and de",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/3",
+        "ok": true,
+        "pred": "```python\ndef below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for op in operations:\n        balance += op\n        if balance < 0:\n            return True\n    return False\n```",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/4",
+        "ok": true,
+        "pred": "```python\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    mean = sum(numbers) / len(numbers)\n    return sum(abs(x - mean) for x in numbers) / len(numbers)\n```",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/5",
+        "ok": true,
+        "pred": "```python\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\n    \"\"\" Insert a number 'delimeter' between every two consecutive elements of input list `numbers'\n    >>> intersperse([], 4",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/6",
+        "ok": true,
+        "pred": "```python\nfrom typing import List\n\n\ndef parse_nested_parens(paren_string: str) -> List[int]:\n    \"\"\" Input to this function is a string represented multiple groups for nested parentheses separated by ",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/7",
+        "ok": true,
+        "pred": "```python\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    \"\"\" Filter an input list of strings only for ones that contain given substring\n    >>> filter_by_substring([], '",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/8",
+        "ok": true,
+        "pred": "```python\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    \"\"\" For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a list.\n    Empty sum sh",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/9",
+        "ok": true,
+        "pred": "```python\ndef rolling_max(numbers: List[int]) -> List[int]:\n    \"\"\" From a given list of integers, generate a list of rolling maximum element found until given moment\n    in the sequence.\n    >>> roll",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/10",
+        "ok": true,
+        "pred": "```python\ndef make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied str",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/11",
+        "ok": true,
+        "pred": "```python\nfrom typing import List\n\n\ndef string_xor(a: str, b: str) -> str:\n    \"\"\" Input are two strings a and b consisting only of 1s and 0s.\n    Perform binary XOR on these inputs and return result ",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/12",
+        "ok": true,
+        "pred": "```python\ndef longest(strings: List[str]) -> Optional[str]:\n    \"\"\" Out of list of strings, return the longest one. Return the first one in case of multiple\n    strings of the same length. Return None",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/13",
+        "ok": true,
+        "pred": "```python\ndef greatest_common_divisor(a: int, b: int) -> int:\n    \"\"\" Return a greatest common divisor of two integers a and b\n    >>> greatest_common_divisor(3, 5)\n    1\n    >>> greatest_common_divis",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/14",
+        "ok": true,
+        "pred": "```python\ndef all_prefixes(string: str) -> List[str]:\n    return [string[:i+1] for i in range(len(string))]\n```",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/15",
+        "ok": true,
+        "pred": "```python\ndef string_sequence(n: int) -> str:\n    \"\"\" Return a string containing space-delimited numbers starting from 0 upto n inclusive.\n    >>> string_sequence(0)\n    '0'\n    >>> string_sequence(5)",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/16",
+        "ok": true,
+        "pred": "```python\ndef count_distinct_characters(string: str) -> int:\n    \"\"\" Given a string, find out how many distinct characters (regardless of case) does it consist of\n    >>> count_distinct_characters('xy",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/17",
+        "ok": true,
+        "pred": "```python\nfrom typing import List\n\n\ndef parse_music(music_string: str) -> List[int]:\n    \"\"\" Input to this function is a string representing musical notes in a special ASCII format.\n    Your task is t",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/18",
+        "ok": true,
+        "pred": "```python\ndef how_many_times(string: str, substring: str) -> int:\n    \"\"\" Find how many times a given substring can be found in the original string. Count overlaping cases.\n    >>> how_many_times('', ",
+        "gold": null
+      },
+      {
+        "id": "HumanEval/19",
+        "ok": true,
+        "pred": "```python\nfrom typing import List\n\n\ndef sort_numbers(numbers: str) -> str:\n    \"\"\" Input is a space-delimited string of numberals from 'zero' to 'nine'.\n    Valid choices are 'zero', 'one', 'two', 'th",
+        "gold": null
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool:list /tmp",
+        "ok": true,
+        "pred": "list_dir",
+        "gold": null
+      },
+      {
+        "id": "tool:list .",
+        "ok": true,
+        "pred": "list_dir",
+        "gold": null
+      },
+      {
+        "id": "tool:read readme",
+        "ok": true,
+        "pred": "read_file",
+        "gold": null
+      },
+      {
+        "id": "tool:read cfg",
+        "ok": true,
+        "pred": "read_file",
+        "gold": null
+      },
+      {
+        "id": "tool:search weather",
+        "ok": true,
+        "pred": "search",
+        "gold": null
+      },
+      {
+        "id": "tool:search rust",
+        "ok": true,
+        "pred": "search",
+        "gold": null
+      },
+      {
+        "id": "tool:add 2 3",
+        "ok": true,
+        "pred": "add",
+        "gold": null
+      },
+      {
+        "id": "tool:add 10 15",
+        "ok": true,
+        "pred": "add",
+        "gold": null
+      },
+      {
+        "id": "tool:write note",
+        "ok": true,
+        "pred": "write_file",
+        "gold": null
+      },
+      {
+        "id": "tool:write log",
+        "ok": true,
+        "pred": "write_file",
+        "gold": null
+      },
+      {
+        "id": "tool:list home",
+        "ok": true,
+        "pred": "list_dir",
+        "gold": null
+      },
+      {
+        "id": "tool:read /etc/hosts",
+        "ok": true,
+        "pred": "read_file",
+        "gold": null
+      },
+      {
+        "id": "tool:search eval",
+        "ok": true,
+        "pred": "search",
+        "gold": null
+      },
+      {
+        "id": "tool:add 100 1",
+        "ok": true,
+        "pred": "add",
+        "gold": null
+      },
+      {
+        "id": "tool:write foo",
+        "ok": true,
+        "pred": "write_file",
+        "gold": null
+      },
+      {
+        "id": "tool:no-tool math",
+        "ok": true,
+        "pred": "56",
+        "gold": null
+      },
+      {
+        "id": "tool:no-tool capital",
+        "ok": true,
+        "pred": "Paris",
+        "gold": null
+      },
+      {
+        "id": "tool:search vs list",
+        "ok": true,
+        "pred": "search",
+        "gold": null
+      },
+      {
+        "id": "tool:read not list",
+        "ok": true,
+        "pred": "read_file",
+        "gold": null
+      },
+      {
+        "id": "tool:add not search",
+        "ok": true,
+        "pred": "add",
+        "gold": null
+      }
+    ]
+  }
+}
