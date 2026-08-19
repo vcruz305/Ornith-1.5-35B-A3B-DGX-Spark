@@ -14,6 +14,6 @@ exec /home/victor/work/k3-vllm-venv/bin/vllm serve "$MODEL" \
   --enable-prefix-caching \
   --moe-backend marlin \
   --gpu-memory-utilization 0.85 \
-  --max-model-len 65536 \
+  --max-model-len 262144 \
   --enable-auto-tool-choice --tool-call-parser qwen3_xml \
   --reasoning-parser qwen3

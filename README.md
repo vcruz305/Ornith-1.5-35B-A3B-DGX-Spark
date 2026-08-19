@@ -36,7 +36,7 @@ vllm serve ./models/Ornith-1.5-35B-A3B-NVFP4 \
   --enable-prefix-caching \
   --moe-backend marlin \
   --gpu-memory-utilization 0.85 \
-  --max-model-len 65536 \
+  --max-model-len 262144 \
   --enable-auto-tool-choice --tool-call-parser qwen3_xml \
   --reasoning-parser qwen3
 ```
@@ -45,9 +45,8 @@ Notes:
 
 - **HF token gate.** A bare `hf download` can silently freeze around ~11 MB in if the token in `~/.cache/huggingface/token` isn't exported into the shell's env first (HTTP 401 masquerading as a hang). Export both `HF_TOKEN` and `HUGGINGFACE_HUB_TOKEN` before downloading.
 - **`--moe-backend marlin`** — vLLM auto-selects `MarlinNvFp4LinearKernel` for the linear layers and the `MARLIN` NVFP4 MoE backend out of the available set (`FLASHINFER_TRTLLM`, `FLASHINFER_CUTEDSL`, `FLASHINFER_CUTLASS`, `VLLM_CUTLASS`, `MARLIN`, `HUMMING`, `EMULATION`) — Marlin was the fastest/most compatible on this GB10 board.
-- **`--max-model-len 65536`** is a deliberate choice, not a ceiling — the model natively handles up to 262144 (and further with YaRN scaling per the model card). One idle Spark had ~92 GB RAM free at load time and reserved ~76 GB for KV cache at this setting; raise it if you want a longer window and have the headroom.
-- Model loads in ~2 min on local NVMe (safetensors read is the long pole, not compute); CUDA graph capture + torch.compile warmup adds another ~1 min before `/health` goes green.
-- **GGUF path exists too** (`ornith-ai/Ornith-1.5-35B-A3B-GGUF`, Q4_K_M ~21.7GB) but is out of scope for this repo — that's a llama.cpp/Turing-card story, tracked separately, not a DGX Spark recipe.
+- **`--max-model-len 262144`** — the model's full native context. vLLM's paged KV allocator only reserves memory proportional to what's actually in-flight, so serving at full context costs nothing extra when idle/short — confirmed live: loads clean, `/v1/models` reports `max_model_len: 262144`, healthy.
+- Model loads in ~2 min on local NVMe (safetensors read is the long pole, not compute); CUDA graph capture + torch.compile warmup adds another ~1-2 min before `/health` goes green.
 
 ### Quick health / smoke check
 
