@@ -27,7 +27,9 @@ export HF_TOKEN=$(cat ~/.cache/huggingface/token)
 export HUGGINGFACE_HUB_TOKEN=$HF_TOKEN
 hf download ornith-ai/Ornith-1.5-35B-A3B-NVFP4 --local-dir ./models/Ornith-1.5-35B-A3B-NVFP4
 
-# 2. Serve (vLLM >= 0.19.1; official recipe uses --tensor-parallel-size 2 for 2x80GB GPUs —
+# 2. Serve (needs the vLLM nightly dev build with GB10/Blackwell (sm_121) + NVFP4/mamba kernel support —
+#    measured on 0.1.dev1+g75231eff2.d20260809; a stable pip release will not have this yet.
+#    Official recipe uses --tensor-parallel-size 2 for 2x80GB GPUs —
 #    a single Spark's 128GB unified memory covers this NVFP4 checkpoint alone, so TP1 is enough)
 vllm serve ./models/Ornith-1.5-35B-A3B-NVFP4 \
   --served-model-name ornith-1.5-35b-a3b-nvfp4 \
